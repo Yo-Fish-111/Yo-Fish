@@ -644,12 +644,14 @@ return {
     labels = {
       k_mot_superb = "Superb",
       k_mot_omega = "Omega",
+      k_mot_abyssal = "Abyssal",
       k_mot_bismuth = "Bismuth"
     },
 
     dictionary = {
       k_mot_superb = "Superb",
       k_mot_omega = "Omega",
+      k_mot_abyssal = "Abyssal",
       k_mot_bismuth = "Bismuth",
       k_not_enough_money = "Not enough money!",
       k_not_enough_slots = "Not enough slots!",

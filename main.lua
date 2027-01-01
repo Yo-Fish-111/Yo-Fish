@@ -203,6 +203,14 @@ SMODS.Rarity {
 }
 
 SMODS.Rarity {
+  key = "abyssal",
+  pools = { ["Joker"] = true },
+  default_weight = 0,
+  badge_colour = HEX('02031A'),
+}
+
+
+SMODS.Rarity {
   key = "bismuth",
   pools = { ["Joker"] = true},
   default_weight = 0.005,
@@ -219,6 +227,7 @@ assert(SMODS.load_file("Items/Jokers/RareJokers.lua"))()
 assert(SMODS.load_file("Items/Jokers/SuperbJokers.lua"))()
 assert(SMODS.load_file("Items/Jokers/LegendaryJokers.lua"))()
 assert(SMODS.load_file("Items/Jokers/OmegaJokers.lua"))()
+assert(SMODS.load_file("Items/Jokers/AbyssalJokers.lua"))()
 assert(SMODS.load_file("Items/Jokers/SinsNVirtues.lua"))()
 assert(SMODS.load_file("Items/Jokers/MetaJokers.lua"))()
 
